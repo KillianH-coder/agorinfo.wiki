@@ -1,0 +1,3 @@
+Welcome to the app agorinfo!
+
+Before we start...
